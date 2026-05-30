@@ -19,5 +19,6 @@ void draw() {
 
   for (int i=0; i < n; i++) {
     robots[i].mostrar();
+    robots[i].mover();
   }    
 }
